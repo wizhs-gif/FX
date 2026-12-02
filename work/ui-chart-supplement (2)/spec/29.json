@@ -1,0 +1,37 @@
+{
+  "number": 29,
+  "name": "empty-states",
+  "note": "",
+  "files": [
+    {
+      "path": "ui/states/empty-market.png",
+      "size": [
+        128,
+        96
+      ],
+      "alpha": true,
+      "anchor": "center",
+      "state": "market"
+    },
+    {
+      "path": "ui/states/empty-ledger.png",
+      "size": [
+        128,
+        96
+      ],
+      "alpha": true,
+      "anchor": "center",
+      "state": "ledger"
+    },
+    {
+      "path": "ui/states/empty-image.png",
+      "size": [
+        128,
+        96
+      ],
+      "alpha": true,
+      "anchor": "center",
+      "state": "image"
+    }
+  ]
+}

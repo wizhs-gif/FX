@@ -1,0 +1,75 @@
+{
+  "number": 13,
+  "name": "input-states",
+  "note": "",
+  "files": [
+    {
+      "path": "ui/controls/input-idle-9slice.png",
+      "size": [
+        160,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 10,
+      "repeat": "9slice",
+      "state": "idle"
+    },
+    {
+      "path": "ui/controls/input-focus-9slice.png",
+      "size": [
+        160,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 10,
+      "repeat": "9slice",
+      "state": "focus"
+    },
+    {
+      "path": "ui/controls/input-error-9slice.png",
+      "size": [
+        160,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 10,
+      "repeat": "9slice",
+      "state": "error"
+    },
+    {
+      "path": "ui/controls/input-disabled-9slice.png",
+      "size": [
+        160,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 10,
+      "repeat": "9slice",
+      "state": "disabled"
+    }
+  ]
+}

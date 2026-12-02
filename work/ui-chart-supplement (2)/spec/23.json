@@ -1,0 +1,27 @@
+{
+  "number": 23,
+  "name": "wick-colors",
+  "note": "Repeat one pixel according to actual high/low.",
+  "files": [
+    {
+      "path": "market/chart/wick-up.png",
+      "size": [
+        1,
+        1
+      ],
+      "alpha": false,
+      "repeat": "y",
+      "state": "up"
+    },
+    {
+      "path": "market/chart/wick-down.png",
+      "size": [
+        1,
+        1
+      ],
+      "alpha": false,
+      "repeat": "y",
+      "state": "down"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "number": 30,
+  "name": "pause-room",
+  "note": "",
+  "files": [
+    {
+      "path": "ui/scenes/pause-room.webp",
+      "size": [
+        1280,
+        720
+      ],
+      "alpha": false
+    }
+  ]
+}

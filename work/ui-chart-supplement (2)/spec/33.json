@@ -1,0 +1,15 @@
+{
+  "number": 33,
+  "name": "settlement-desk",
+  "note": "",
+  "files": [
+    {
+      "path": "ui/scenes/settlement-desk.webp",
+      "size": [
+        1280,
+        720
+      ],
+      "alpha": false
+    }
+  ]
+}

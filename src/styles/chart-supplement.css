@@ -1,0 +1,83 @@
+/* Supplied UI pack: fixed corners, data-driven centers, and a clean chart. */
+:root { --paper-art: url('/assets/ui/textures/pink-paper-tile.png'); }
+.game-shell { background: #fff7fb url('/assets/ui/scenes/trading-room.webp') center top / cover no-repeat fixed; }
+.game-shell::before { display: none; }
+.game-card { background: linear-gradient(#fffafdf2, #fffafdf2), var(--paper-art); border: 2px solid transparent; border-image: url('/assets/ui/frames/card-paper-9slice.png') 16 / 16px / 0 stretch; border-radius: 0; box-shadow: 3px 3px 0 #d9a3bf26; }
+.card-heading { border-bottom: 0; }
+.game-topbar, .game-status { border: 2px solid transparent; border-image: url('/assets/ui/frames/bar-top-9slice.png') 10 12 fill / 10px 12px / 0 stretch; }
+.game-topbar { padding: 12px 14px; margin-bottom: 14px; }
+.game-status { border-image-source: url('/assets/ui/frames/bar-status-9slice.png'); padding: 12px 14px; margin-top: 14px; }
+.character-portrait.character-portrait--art { background: #fff3f9 url('/assets/ui/scenes/portrait-room.webp') center / cover no-repeat; border-radius: 0; }
+.character-portrait--art .portrait-ring { display: none; }
+.character-message, .character-recommendation, .trade-feedback__speech { border: 2px solid transparent; border-image: url('/assets/ui/frames/dialogue-9slice.png') 16 fill / 16px / 0 stretch; border-radius: 0; background: none; box-shadow: none; }
+.character-message { position: relative; padding: 12px; font-style: normal; }
+.character-message::before { content: ''; position: absolute; left: -16px; top: 18px; width: 20px; height: 16px; background: url('/assets/ui/frames/dialogue-tail.png') center / contain no-repeat; image-rendering: pixelated; }
+.character-tip { border: 2px solid transparent; border-image: url('/assets/ui/controls/tooltip-9slice.png') 10 fill / 10px / 0 stretch; background: none; padding: 10px; }
+.save-indicator, .challenge-badge, .market-event-popup__tags > span { border: 1px solid transparent; border-image: url('/assets/ui/controls/badge-9slice.png') 10 fill / 8px / 0 stretch; border-radius: 0; padding: 6px 8px; background: none; }
+
+/* State changes swap the frame only, so labels and hit targets stay in place. */
+button {
+  --button-idle: url('/assets/ui/controls/button-secondary-idle.png');
+  --button-hover: url('/assets/ui/controls/button-secondary-hover.png');
+  --button-pressed: url('/assets/ui/controls/button-secondary-pressed.png');
+  --button-disabled: url('/assets/ui/controls/button-secondary-disabled.png');
+  --button-slice: 8 10; --button-border: 8px 10px;
+}
+.game-actions button, .card-heading > button, .session-buttons button, .settings-body button, .primary-button, .secondary-button, .trade-button, .recommendation-actions button, .settlement-repayment button, .side-toggle button {
+  border: 2px solid transparent; border-image: var(--button-idle) var(--button-slice) fill / var(--button-border) / 0 stretch;
+  border-radius: 0; padding: 9px 14px; background: none; color: #4c2039; box-shadow: none; font-weight: 650;
+}
+.game-actions button:hover:not(:disabled), .card-heading > button:hover:not(:disabled), .session-buttons button:hover:not(:disabled), .settings-body button:hover:not(:disabled), .primary-button:hover:not(:disabled), .secondary-button:hover:not(:disabled), .trade-button:hover:not(:disabled), .recommendation-actions button:hover:not(:disabled), .settlement-repayment button:hover:not(:disabled), .side-toggle button:hover:not(:disabled) { border-image-source: var(--button-hover); background: none; color: #4c2039; box-shadow: none; }
+.game-actions button:active:not(:disabled), .card-heading > button:active:not(:disabled), .session-buttons button:active:not(:disabled), .settings-body button:active:not(:disabled), .primary-button:active:not(:disabled), .secondary-button:active:not(:disabled), .trade-button:active:not(:disabled), .recommendation-actions button:active:not(:disabled), .settlement-repayment button:active:not(:disabled), .side-toggle button:active:not(:disabled) { border-image-source: var(--button-pressed); }
+.game-actions button:disabled, .session-buttons button:disabled, .settings-body button:disabled, .primary-button:disabled, .secondary-button:disabled, .trade-button:disabled, .recommendation-actions button:disabled, .settlement-repayment button:disabled, .side-toggle button:disabled { border-image-source: var(--button-disabled); opacity: 1; color: #71576a; }
+.game-actions .end-day-button, .primary-button, .settlement-repayment button {
+  --button-idle: url('/assets/ui/controls/button-primary-idle.png'); --button-hover: url('/assets/ui/controls/button-primary-hover.png'); --button-pressed: url('/assets/ui/controls/button-primary-pressed.png'); --button-disabled: url('/assets/ui/controls/button-primary-disabled.png'); --button-slice: 10 12; --button-border: 10px 12px;
+}
+.trade-button--open:not(.is-short), .trade-button--add, .challenge-start-long, .side-toggle .is-long {
+  --button-idle: url('/assets/ui/controls/button-long-idle.png'); --button-hover: url('/assets/ui/controls/button-long-hover.png'); --button-pressed: url('/assets/ui/controls/button-long-pressed.png'); --button-disabled: url('/assets/ui/controls/button-long-disabled.png'); --button-slice: 10 12; --button-border: 10px 12px;
+}
+.trade-button--open.is-short, .challenge-start-short, .side-toggle .is-short, .trading-card:has(.position-strip .is-short) .trade-button--add {
+  --button-idle: url('/assets/ui/controls/button-short-idle.png'); --button-hover: url('/assets/ui/controls/button-short-hover.png'); --button-pressed: url('/assets/ui/controls/button-short-pressed.png'); --button-disabled: url('/assets/ui/controls/button-short-disabled.png'); --button-slice: 10 12; --button-border: 10px 12px;
+}
+.ticker-card, .chart-toolbar button { border: 2px solid transparent; border-image: url('/assets/ui/controls/choice-idle-9slice.png') 10 12 fill / 10px 12px / 0 stretch; border-radius: 0; background: none; box-shadow: none; }
+.ticker-card:hover, .chart-toolbar button:hover { border-image-source: url('/assets/ui/controls/choice-hover-9slice.png'); background: none; box-shadow: none; }
+.ticker-card.is-selected, .chart-toolbar button.active { border-image-source: url('/assets/ui/controls/choice-selected-9slice.png'); background: none; box-shadow: none; }
+.ticker-card:disabled, .chart-toolbar button:disabled { border-image-source: url('/assets/ui/controls/choice-disabled-9slice.png'); }
+.chart-toolbar button { padding: 5px 8px; }
+.trading-input-wrap, .settlement-repayment input { border: 2px solid transparent; border-image: url('/assets/ui/controls/input-idle-9slice.png') 10 12 fill / 10px 12px / 0 stretch; border-radius: 0; background: none; }
+.trading-input-wrap:focus-within, .settlement-repayment input:focus { border-image-source: url('/assets/ui/controls/input-focus-9slice.png'); }
+.trading-input-wrap:has(input:invalid), .settlement-repayment input:invalid { border-image-source: url('/assets/ui/controls/input-error-9slice.png'); }
+.trading-input-wrap:has(input:disabled), .settlement-repayment input:disabled { border-image-source: url('/assets/ui/controls/input-disabled-9slice.png'); }
+.trading-input-wrap input { background: transparent; }
+.trading-field select { border: 2px solid transparent; border-image: url('/assets/ui/controls/select-idle-9slice.png') 12 fill / 12px / 0 stretch; border-radius: 0; background-color: #fffafd; padding-inline: 12px; }
+.trading-field select:focus { border-image-source: url('/assets/ui/controls/select-focus-9slice.png'); }
+.trading-field select:disabled { border-image-source: url('/assets/ui/controls/select-disabled-9slice.png'); }
+.meter, .progress-track { height: 16px; padding: 4px 6px; border: 0 solid transparent; border-image: url('/assets/ui/controls/progress-track.png') 0 8 fill / 0 8px / 0 stretch; border-radius: 0; background: none; overflow: hidden; }
+.meter span, .progress-track span { display: block; height: 8px; max-width: 100%; background: url('/assets/ui/controls/progress-fill-pink.png') left center / 8px 8px repeat-x; box-shadow: none; }
+.meter span { background-image: url('/assets/ui/controls/progress-fill-mint.png'); }
+
+.risk-summary { border: 2px solid transparent; border-image: url('/assets/ui/frames/risk-safe-9slice.png') 16 / 16px / 0 stretch; border-radius: 0; }
+.risk-summary--warning { border-image-source: url('/assets/ui/frames/risk-warning-9slice.png'); }
+.risk-summary--danger { border-image-source: url('/assets/ui/frames/risk-danger-9slice.png'); }
+.position-strip { border: 2px solid transparent; border-image: url('/assets/ui/frames/position-long-9slice.png') 12 12 12 20 fill / 12px 12px 12px 20px / 0 stretch; padding: 12px 16px 12px 24px; border-radius: 0; background: none; }
+.position-strip:has(.is-short) { border-image-source: url('/assets/ui/frames/position-short-9slice.png'); }
+.market-event-popup, .position-notice, .toast-error { border: 2px solid transparent; border-image: url('/assets/ui/frames/notice-normal-9slice.png') 16 20 / 16px 20px / 0 stretch; border-radius: 0; }
+.market-event-popup--danger, .toast-error { border-image-source: url('/assets/ui/frames/notice-warning-9slice.png'); }
+.market-event-popup__heading { margin: 5px 5px 0; }
+.empty-state { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 16px 10px; }
+.empty-state img { width: 64px; height: 48px; flex: none; image-rendering: pixelated; }
+.market-event-popup__art-fallback img { width: 80px; height: 60px; margin-inline: auto; object-fit: contain; }
+.market-event-popup--compact .market-event-popup__art-fallback img { width: 40px; height: 30px; }
+
+/* These backgrounds live behind dialog cards, away from figures and controls. */
+.settlement-overlay { background: linear-gradient(#f9e0edbd, #f9e0edbd), url('/assets/ui/scenes/pause-room.webp') center / cover no-repeat; }
+.settlement-card, .settings-card, .session-card, .end-card { border-image-source: url('/assets/ui/frames/dialog-paper-9slice.png'); border-image-slice: 28; border-image-width: 20px; }
+.challenge-card { background: linear-gradient(#fffafdf0, #fffafdf0), url('/assets/ui/scenes/challenge-backdrop.webp') center / cover no-repeat; }
+.trade-feedback__card { border-image: url('/assets/ui/frames/receipt-9slice.png') 20 16 / 20px 16px / 0 round; border-radius: 0; }
+
+/* No glow image, no texture grid and no heading divider over the playfield. */
+.game-card.chart-surface { background: #fffafd; border-image-source: url('/assets/market/chart/chart-surface-9slice.png'); border-image-slice: 12; border-image-width: 12px; }
+.chart-wrap { background: none; }
+.chart-card::after { display: none; }
+.chart-empty-art { position: absolute; top: 100px; left: calc(50% - 32px); width: 64px; height: 48px; pointer-events: none; image-rendering: pixelated; opacity: .6; }
+@media (max-width: 620px) { .game-topbar { padding: 10px; }.character-message { margin-inline: 12px; }.empty-state { font-size: 11px; }.market-event-popup__art-fallback img { width: 48px; height: 36px; } }

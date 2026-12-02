@@ -1,0 +1,32 @@
+{
+  "number": 6,
+  "name": "dialogue",
+  "note": "",
+  "files": [
+    {
+      "path": "ui/frames/dialogue-9slice.png",
+      "size": [
+        128,
+        96
+      ],
+      "alpha": true,
+      "slice": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "content_inset": 10,
+      "repeat": "9slice"
+    },
+    {
+      "path": "ui/frames/dialogue-tail.png",
+      "size": [
+        20,
+        16
+      ],
+      "alpha": true,
+      "anchor": "right-center"
+    }
+  ]
+}

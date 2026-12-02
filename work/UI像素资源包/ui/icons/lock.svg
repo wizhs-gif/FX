@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" shape-rendering="crispEdges" role="img" aria-label="lock">
+  <title>lock</title>
+  <path d="M7 3H17L20 6V12H17V7L16 6H8L7 7V12H4V6L7 3Z" fill="#431b42"/>
+  <path d="M8 7H16V9H8Z" fill="#ffc6df"/>
+  <path d="M3 11H21V22H3V11Z" fill="#431b42"/>
+  <path d="M5 13H19V20H5Z" fill="#e54394"/>
+  <path d="M11 15H13V18H11Z" fill="#fff4f9"/>
+</svg>

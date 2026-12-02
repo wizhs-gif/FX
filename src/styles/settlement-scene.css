@@ -1,0 +1,157 @@
+/* A composed day-end scene: character on rose, accounts on untextured paper. */
+.settlement-overlay.settlement-scene {
+  --settlement-ink: #4e2b40;
+  --settlement-muted: #8c697b;
+  --settlement-accent: #ad3c70;
+  background: radial-gradient(ellipse at 15% 20%, #f4c9db 0, transparent 55%), radial-gradient(ellipse at 90% 85%, #e9dce9 0, transparent 55%), #f8eaf0;
+  padding: 36px;
+}
+.settlement-scene .settlement-card {
+  display: grid;
+  grid-template-columns: minmax(320px, .85fr) minmax(0, 1.15fr);
+  width: min(1120px, 100%);
+  max-height: none;
+  padding: 0;
+  border: 1px solid #e6c7d5;
+  border-image: none;
+  border-radius: 4px;
+  background: #fffcfa;
+  overflow: hidden;
+  color: var(--settlement-ink);
+  box-shadow: 0 26px 80px #70304f17, 0 3px 12px #70304f0b;
+}
+.settlement-story {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 32px 32px 0;
+  background: linear-gradient(155deg, #fbe0e8, #edb9cf);
+  overflow: hidden;
+}
+.settlement-story__day { display: flex; justify-content: space-between; gap: 12px; align-items: center; color: #895368; }
+.settlement-story__day > span { font-size: 10px; letter-spacing: .1em; }
+.settlement-story__day > b { font: 700 14px Consolas, monospace; white-space: nowrap; }
+.settlement-scene .settlement-result { display: block; margin: 38px 0 0; padding: 0; border: 0; background: none; border-radius: 0; }
+.settlement-scene .settlement-result__label { font-size: 12px; color: #946075; letter-spacing: .15em; }
+.settlement-scene .settlement-result > strong { display: block; font-size: clamp(30px, 3vw, 42px); line-height: 1.35; font-weight: 800; letter-spacing: .08em; color: #793b56; margin: 10px 0 14px; }
+.settlement-result > p { margin: 0; color: #88576d; font-size: 15px; line-height: 1.8; white-space: pre-line; }
+.settlement-story__portrait { position: relative; isolation: isolate; margin: auto -30px 0; min-height: 270px; display: grid; align-items: end; }
+.settlement-kurumi { display: block; position: relative; width: 100%; height: auto; max-height: 330px; object-fit: contain; object-position: center bottom; image-rendering: pixelated; z-index: 1; }
+.settlement-scene .settlement-art { inset: 0; opacity: .22; mask-image: radial-gradient(ellipse, #000 15%, transparent 70%); }
+.settlement-scene .settlement-art > .asset-effect { top: auto; bottom: 0; width: 100%; }
+.settlement-scene .settlement-art .settlement-art__particles { width: 180px; left: auto; right: 0; top: 0; bottom: auto; }
+.settlement-story__quote { position: relative; z-index: 2; margin: 0 -32px; padding: 19px 32px 23px; background: #fff4f5cc; border: 0; }
+.settlement-story__quote > span { font-size: 11px; font-weight: 700; color: #a74d73; letter-spacing: .15em; }
+.settlement-story__quote > p { margin: 7px 0 0; font-size: 13px; line-height: 1.7; color: #714457; }
+.settlement-ledger { min-width: 0; padding: 34px 40px 32px; }
+.settlement-ledger__heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.settlement-ledger__heading small { font: 11px Consolas, monospace; letter-spacing: .18em; color: #a47188; }
+.settlement-scene .settlement-ledger__heading h2 { font-size: 21px; margin: 7px 0 0; font-weight: 700; letter-spacing: .04em; }
+.settlement-ledger__issue { font: 14px Consolas, monospace; color: #b791a4; }
+.settlement-ledger__heading button { border: 0; background: none; font-size: 12px; color: #8c697b; cursor: pointer; padding: 8px; }
+.settlement-performance { margin-top: 29px; padding-bottom: 25px; border-bottom: 1px solid #ecdde3; }
+.settlement-performance > span { color: var(--settlement-muted); font-size: 13px; }
+.settlement-performance > strong { display: block; margin: 9px 0 14px; font: 700 clamp(28px, 3.2vw, 42px)/1.25 Consolas, monospace; letter-spacing: -.04em; overflow-wrap: anywhere; color: #773d58; }
+.settlement-performance > div { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 12px; color: var(--settlement-muted); }
+.settlement-performance b { color: #785568; font-weight: 500; font-variant-numeric: tabular-nums; margin-left: 5px; }
+.settlement-performance__status { color: #9b5c76; }
+[data-result="success"] .settlement-performance__status { color: #347d68; }
+.settlement-debt h3 { font-size: 14px; font-weight: 700; margin: 23px 0 17px; }
+.settlement-debt h3 small { margin-left: 8px; font-size: 10px; font-weight: 400; color: #a28292; }
+.settlement-accounts { display: grid; gap: 13px; margin: 0; font-size: 13px; }
+.settlement-accounts > div { display: flex; align-items: baseline; justify-content: space-between; gap: 18px; }
+.settlement-accounts dt { flex: none; color: var(--settlement-muted); }
+.settlement-accounts dd { margin: 0; text-align: right; font: 600 15px/1.5 Consolas, monospace; overflow-wrap: anywhere; min-width: 0; }
+.settlement-accounts__total dt { color: var(--settlement-ink); }
+.settlement-accounts__total dd { color: var(--settlement-accent); }
+.settlement-account-note { position: relative; display: flex; align-items: center; gap: 10px; margin-top: 18px; padding: 12px 14px; background: #faf0f3; }
+.settlement-account-note > p { margin: 0; font-size: 12px; line-height: 1.8; color: #886374; }
+.settlement-scene .settlement-repayment { margin: 24px 0 0; gap: 10px; }
+.settlement-repayment__heading { justify-content: space-between; align-items: baseline; flex-wrap: wrap; }
+.settlement-scene .settlement-repayment label { font-size: 13px; font-weight: 650; }
+.settlement-repayment__heading > span { font-size: 11px; color: var(--settlement-muted); }
+.settlement-repayment__heading b { font-weight: 500; color: #785568; font-variant-numeric: tabular-nums; }
+.settlement-scene .settlement-repayment__controls { display: grid; grid-template-columns: minmax(90px, 1fr) minmax(210px, 1.4fr); gap: 12px; }
+.settlement-scene .settlement-repayment input { width: 100%; min-height: 48px; padding: 10px 14px; border: 1px solid #dfc6d2; border-image: none; border-radius: 3px; background: #fff; font: 16px Consolas, monospace; color: var(--settlement-ink); }
+.settlement-scene .settlement-repayment input:focus { outline: 2px solid #ae567e; outline-offset: 2px; }
+.settlement-scene .settlement-repayment button { padding: 12px 14px; border: 1px solid #9b3564; border-image: none; border-radius: 3px; background: #ad3c70; color: #fff7fb; min-height: 48px; font-size: 13px; box-shadow: 0 3px 0 #862b53; }
+.settlement-scene .settlement-repayment button:hover:not(:disabled) { background: #963160; border-image: none; color: #fff; box-shadow: 0 3px 0 #742045; }
+.settlement-scene .settlement-repayment button:active:not(:disabled) { transform: translateY(2px); box-shadow: none; }
+.settlement-scene .settlement-repayment button:disabled { border-image: none; background: #d0acbd; color: #fff; }
+.settlement-repayment button > span { margin-left: 8px; }
+.settlement-scene .settlement-repayment > small { font-size: 10px; line-height: 1.8; color: #9c7f8d; }
+/* The run ending shares the same portrait and paper language as daily settlement. */
+.end-story__title { margin-top: 34px; }
+.end-story__title > span { font-size: 12px; color: #946075; letter-spacing: .15em; }
+.end-scene .end-story__title h1 { color: #793b56; font-size: clamp(30px, 3vw, 42px); line-height: 1.5; letter-spacing: .06em; margin: 12px 0; }
+.end-story__title > p { color: #88576d; font-size: 13px; line-height: 1.8; margin: 0; }
+.end-summary { display: flex; flex-direction: column; }
+.end-summary__status { font-size: 11px; color: #946075; }
+.end-survival { padding: 30px 0 24px; }
+.end-survival > span { font-size: 13px; color: var(--settlement-muted); }
+.end-survival > strong { display: block; margin-top: 7px; font: 700 64px/1.1 Consolas, monospace; color: #773d58; }
+.end-survival small { font-size: 16px; font-weight: 400; line-height: 1.5; margin-left: 12px; color: var(--settlement-muted); }
+.end-reason { padding: 16px 18px; background: #faf0f3; }
+.end-reason h3 { margin: 0 0 6px; color: #98677e; font-size: 11px; font-weight: 600; }
+.end-reason p { color: #704457; font-size: 14px; line-height: 1.8; margin: 0; }
+.end-accounts { gap: 18px; padding: 26px 0; }
+.end-accounts__net { border-top: 1px solid #ecdde3; padding-top: 18px; }
+.end-accounts__net dt { color: var(--settlement-ink); }
+.end-accounts__net dd { font-size: 24px; }
+.end-accounts__net[data-negative="true"] dd { color: #b04468; }
+.end-retry { margin-top: auto; padding-top: 4px; }
+.end-retry > p, .end-retry details { font-size: 11px; line-height: 1.8; color: #8c697b; margin: 0 0 9px; }
+.end-retry summary { cursor: pointer; width: fit-content; padding: 4px 0; }
+.end-retry details p { margin: 7px 0; overflow-wrap: anywhere; font-family: Consolas, monospace; }
+.end-scene .end-restart { width: 100%; min-height: 48px; margin-top: 12px; padding: 12px 18px; font-size: 14px; font-weight: 650; line-height: 1.5; font-family: inherit; border: 1px solid #9b3564; border-radius: 3px; background: #ad3c70; color: #fff7fb; box-shadow: 0 3px 0 #862b53; cursor: pointer; }
+.end-scene .end-restart:hover { background: #963160; }
+.end-scene .end-restart:active { transform: translateY(2px); box-shadow: none; }
+.end-restart > span { margin-left: 12px; }
+@media (max-width: 900px) {
+  .settlement-overlay.settlement-scene { padding: 24px; }
+  .settlement-scene .settlement-card { grid-template-columns: minmax(240px, .75fr) minmax(0, 1.25fr); }
+  .settlement-story { padding: 26px 24px 0; }
+  .settlement-story__day { align-items: start; flex-direction: column; gap: 8px; }
+  .settlement-story__quote { margin-inline: -24px; padding-inline: 24px; }
+  .settlement-ledger { padding: 28px; }
+  .settlement-scene .settlement-repayment__controls { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .settlement-overlay.settlement-scene { padding: 16px; align-items: start; }
+  .settlement-scene .settlement-card { display: block; }
+  .settlement-story { position: relative; min-height: 225px; padding: 23px 22px; }
+  .settlement-story__day { flex-direction: row; }
+  .settlement-story__day > span { font-size: 8px; }
+  .settlement-story__day > b { font-size: 11px; }
+  .settlement-scene .settlement-result { position: relative; z-index: 2; margin-top: 26px; max-width: 62%; }
+  .settlement-scene .settlement-result > strong { font-size: 29px; letter-spacing: .01em; margin: 8px 0; }
+  .settlement-scene .settlement-result__label { font-size: 10px; letter-spacing: .03em; }
+  .settlement-result > p { font-size: 12px; line-height: 1.8; }
+  .settlement-story__portrait { position: absolute; right: -10px; bottom: 0; width: 200px; min-height: 0; margin: 0; }
+  .settlement-kurumi { max-height: 210px; }
+  .settlement-story__quote { display: none; }
+  .settlement-ledger { padding: 25px 22px; }
+  .settlement-ledger__heading h2 { font-size: 19px; }
+  .settlement-ledger__heading small { font-size: 9px; }
+  .settlement-performance { margin-top: 22px; padding-bottom: 20px; }
+  .settlement-performance > strong { font-size: 32px; }
+  .settlement-accounts { font-size: 12px; gap: 12px; }
+  .settlement-accounts dd { font-size: 14px; }
+  .settlement-account-note { padding: 10px; gap: 8px; }
+  .settlement-repayment__heading { display: flex !important; gap: 8px; }
+  .settlement-scene .settlement-repayment__controls { grid-template-columns: 1fr; }
+  .end-story__title { position: relative; z-index: 2; max-width: 60%; margin-top: 22px; }
+  .end-scene .end-story__title h1 { font-size: 28px; line-height: 1.4; margin: 8px 0; }
+  .end-story__title > span { font-size: 10px; }
+  .end-story__title > p { font-size: 11px; max-width: 140px; }
+  .end-survival { padding: 23px 0; }
+  .end-survival > strong { font-size: 52px; }
+  .end-reason { padding: 14px; }
+  .end-reason p { font-size: 13px; }
+}
+@media (max-width: 380px) {
+  .end-scene .end-story__title { max-width: 130px; }
+  .end-scene .end-story__title h1 { font-size: 23px; letter-spacing: 0; }
+  .end-story__title > p { max-width: 112px; }
+  .end-scene .settlement-story__portrait { width: 160px; right: -8px; }
+}

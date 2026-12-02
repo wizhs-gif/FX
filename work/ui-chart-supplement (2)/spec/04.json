@@ -1,0 +1,23 @@
+{
+  "number": 4,
+  "name": "card-paper-9slice",
+  "note": "",
+  "files": [
+    {
+      "path": "ui/frames/card-paper-9slice.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha": true,
+      "slice": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "content_inset": 12,
+      "repeat": "9slice"
+    }
+  ]
+}

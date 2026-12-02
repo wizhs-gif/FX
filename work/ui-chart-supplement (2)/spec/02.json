@@ -1,0 +1,15 @@
+{
+  "number": 2,
+  "name": "portrait-room",
+  "note": "",
+  "files": [
+    {
+      "path": "ui/scenes/portrait-room.webp",
+      "size": [
+        384,
+        448
+      ],
+      "alpha": false
+    }
+  ]
+}

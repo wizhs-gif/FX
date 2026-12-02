@@ -1,0 +1,41 @@
+{
+  "number": 35,
+  "name": "terminal-bars",
+  "note": "",
+  "files": [
+    {
+      "path": "ui/frames/bar-top-9slice.png",
+      "size": [
+        128,
+        64
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 8,
+      "repeat": "9slice",
+      "state": "top"
+    },
+    {
+      "path": "ui/frames/bar-status-9slice.png",
+      "size": [
+        128,
+        64
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 8,
+      "repeat": "9slice",
+      "state": "status"
+    }
+  ]
+}

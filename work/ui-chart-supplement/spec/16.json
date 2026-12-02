@@ -1,0 +1,53 @@
+{
+  "number": 16,
+  "name": "progress-parts",
+  "note": "",
+  "files": [
+    {
+      "path": "ui/controls/progress-track.png",
+      "size": [
+        128,
+        16
+      ],
+      "alpha": true,
+      "slice": [
+        8,
+        0,
+        8,
+        0
+      ],
+      "content_inset": 0,
+      "repeat": "x"
+    },
+    {
+      "path": "ui/controls/progress-fill-pink.png",
+      "size": [
+        8,
+        8
+      ],
+      "alpha": true,
+      "repeat": "x",
+      "state": "pink"
+    },
+    {
+      "path": "ui/controls/progress-fill-mint.png",
+      "size": [
+        8,
+        8
+      ],
+      "alpha": true,
+      "repeat": "x",
+      "state": "mint"
+    },
+    {
+      "path": "ui/controls/progress-fill-warning.png",
+      "size": [
+        8,
+        8
+      ],
+      "alpha": true,
+      "repeat": "x",
+      "state": "warning"
+    }
+  ]
+}

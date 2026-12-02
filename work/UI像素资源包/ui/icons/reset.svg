@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" shape-rendering="crispEdges" role="img" aria-label="reset">
+  <title>reset</title>
+  <path d="M12 3A9 9 0 1 1 3 12H6A6 6 0 1 0 12 6V3Z" fill="#431b42"/>
+  <path d="M12 5A7 7 0 1 1 5 12H7A5 5 0 1 0 12 7V5Z" fill="#e54394"/>
+  <path d="M2 3H12V13L9 10L6 7L2 3Z" fill="#431b42"/>
+  <path d="M5 5H10V10L5 5Z" fill="#e54394"/>
+</svg>

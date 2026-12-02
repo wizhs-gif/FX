@@ -1,0 +1,62 @@
+{
+  "number": 15,
+  "name": "slider-parts",
+  "note": "Reserve only; not wired to leverage selection.",
+  "files": [
+    {
+      "path": "ui/controls/slider-track.png",
+      "size": [
+        96,
+        8
+      ],
+      "alpha": true,
+      "slice": [
+        4,
+        0,
+        4,
+        0
+      ],
+      "content_inset": 0,
+      "repeat": "x"
+    },
+    {
+      "path": "ui/controls/slider-fill.png",
+      "size": [
+        8,
+        4
+      ],
+      "alpha": false,
+      "repeat": "x"
+    },
+    {
+      "path": "ui/controls/slider-thumb-idle.png",
+      "size": [
+        20,
+        24
+      ],
+      "alpha": true,
+      "anchor": "center",
+      "state": "idle"
+    },
+    {
+      "path": "ui/controls/slider-thumb-focus.png",
+      "size": [
+        20,
+        24
+      ],
+      "alpha": true,
+      "anchor": "center",
+      "state": "focus"
+    },
+    {
+      "path": "ui/controls/slider-thumb-disabled.png",
+      "size": [
+        20,
+        24
+      ],
+      "alpha": true,
+      "anchor": "center",
+      "state": "disabled"
+    }
+  ]
+}

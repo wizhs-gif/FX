@@ -1,0 +1,16 @@
+{
+  "number": 20,
+  "name": "chart-grid-reference",
+  "note": "Visual reference only; renderer positions actual grid.",
+  "files": [
+    {
+      "path": "market/chart/chart-grid-tile.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha": true,
+      "repeat": "xy"
+    }
+  ]
+}

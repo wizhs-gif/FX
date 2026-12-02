@@ -1,0 +1,248 @@
+[
+  {
+    "path": "work\\UI像素资源包\\ui\\icons\\caret-down.svg",
+    "bytes": 322
+  },
+  {
+    "path": "work\\UI像素资源包\\ui\\icons\\caret-up.svg",
+    "bytes": 322
+  },
+  {
+    "path": "work\\UI像素资源包\\ui\\icons\\close.svg",
+    "bytes": 394
+  },
+  {
+    "path": "work\\UI像素资源包\\ui\\icons\\lock.svg",
+    "bytes": 443
+  },
+  {
+    "path": "work\\UI像素资源包\\ui\\icons\\mute.svg",
+    "bytes": 422
+  },
+  {
+    "path": "work\\UI像素资源包\\ui\\icons\\pause.svg",
+    "bytes": 313
+  },
+  {
+    "path": "work\\UI像素资源包\\ui\\icons\\play.svg",
+    "bytes": 284
+  },
+  {
+    "path": "work\\UI像素资源包\\ui\\icons\\plus.svg",
+    "bytes": 323
+  },
+  {
+    "path": "work\\UI像素资源包\\ui\\icons\\reset.svg",
+    "bytes": 431
+  },
+  {
+    "path": "work\\UI像素资源包\\ui\\icons\\sound.svg",
+    "bytes": 429
+  },
+  {
+    "path": "work\\UI像素资源包\\ui\\icons\\warning.svg",
+    "bytes": 367
+  },
+  {
+    "path": "work\\UI像素资源包\\ui\\logo-mark.svg",
+    "bytes": 996
+  },
+  {
+    "path": "work\\UI像素资源包\\ui\\overlays\\scanlines.png",
+    "bytes": 4640,
+    "size": [
+      1024,
+      1024
+    ],
+    "frames": 1,
+    "mode": "RGBA",
+    "alpha_bbox": [
+      0,
+      0,
+      1024,
+      1021
+    ],
+    "durations": [
+      null
+    ]
+  },
+  {
+    "path": "work\\UI像素资源包\\ui\\textures\\panel.webp",
+    "bytes": 242,
+    "size": [
+      512,
+      512
+    ],
+    "frames": 1,
+    "mode": "RGB",
+    "alpha_bbox": [
+      0,
+      0,
+      512,
+      512
+    ],
+    "durations": [
+      0
+    ]
+  },
+  {
+    "path": "work\\market-settlement-pixel-assets\\market\\effects\\chart-glow.png",
+    "bytes": 8957,
+    "size": [
+      580,
+      220
+    ],
+    "frames": 1,
+    "mode": "RGBA",
+    "alpha_bbox": [
+      9,
+      6,
+      572,
+      220
+    ],
+    "durations": [
+      null
+    ]
+  },
+  {
+    "path": "work\\market-settlement-pixel-assets\\market\\effects\\liquidation-flash.webp",
+    "bytes": 2442,
+    "size": [
+      4608,
+      432
+    ],
+    "frames": 1,
+    "mode": "RGBA",
+    "alpha_bbox": [
+      0,
+      0,
+      4608,
+      432
+    ],
+    "durations": [
+      0
+    ]
+  },
+  {
+    "path": "work\\market-settlement-pixel-assets\\market\\effects\\order-marker.svg",
+    "bytes": 552
+  },
+  {
+    "path": "work\\market-settlement-pixel-assets\\market\\effects\\price-pulse.webp",
+    "bytes": 624,
+    "size": [
+      1024,
+      128
+    ],
+    "frames": 1,
+    "mode": "RGBA",
+    "alpha_bbox": [
+      52,
+      0,
+      1024,
+      128
+    ],
+    "durations": [
+      0
+    ]
+  },
+  {
+    "path": "work\\market-settlement-pixel-assets\\market\\effects\\volume-burst.webp",
+    "bytes": 2448,
+    "size": [
+      3072,
+      256
+    ],
+    "frames": 1,
+    "mode": "RGBA",
+    "alpha_bbox": [
+      112,
+      16,
+      3064,
+      248
+    ],
+    "durations": [
+      0
+    ]
+  },
+  {
+    "path": "work\\market-settlement-pixel-assets\\settlement\\effects\\day-stamp.svg",
+    "bytes": 766
+  },
+  {
+    "path": "work\\market-settlement-pixel-assets\\settlement\\effects\\debt-warning.webp",
+    "bytes": 582,
+    "size": [
+      3072,
+      256
+    ],
+    "frames": 1,
+    "mode": "RGBA",
+    "alpha_bbox": [
+      16,
+      16,
+      3056,
+      240
+    ],
+    "durations": [
+      0
+    ]
+  },
+  {
+    "path": "work\\market-settlement-pixel-assets\\settlement\\effects\\failure.webp",
+    "bytes": 4828,
+    "size": [
+      7680,
+      512
+    ],
+    "frames": 1,
+    "mode": "RGBA",
+    "alpha_bbox": [
+      8,
+      8,
+      7672,
+      504
+    ],
+    "durations": [
+      0
+    ]
+  },
+  {
+    "path": "work\\market-settlement-pixel-assets\\settlement\\effects\\reward-particles.webp",
+    "bytes": 2138,
+    "size": [
+      2560,
+      256
+    ],
+    "frames": 1,
+    "mode": "RGBA",
+    "alpha_bbox": [
+      112,
+      40,
+      2520,
+      216
+    ],
+    "durations": [
+      0
+    ]
+  },
+  {
+    "path": "work\\market-settlement-pixel-assets\\settlement\\effects\\success.webp",
+    "bytes": 5038,
+    "size": [
+      9216,
+      512
+    ],
+    "frames": 1,
+    "mode": "RGBA",
+    "alpha_bbox": [
+      8,
+      8,
+      9200,
+      504
+    ],
+    "durations": [
+      0
+    ]
+  }
+]

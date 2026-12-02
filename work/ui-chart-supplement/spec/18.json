@@ -1,0 +1,39 @@
+{
+  "number": 18,
+  "name": "tooltip-and-badge",
+  "note": "",
+  "files": [
+    {
+      "path": "ui/controls/tooltip-9slice.png",
+      "size": [
+        96,
+        64
+      ],
+      "alpha": true,
+      "slice": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "content_inset": 6,
+      "repeat": "9slice"
+    },
+    {
+      "path": "ui/controls/badge-9slice.png",
+      "size": [
+        80,
+        32
+      ],
+      "alpha": true,
+      "slice": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "content_inset": 6,
+      "repeat": "9slice"
+    }
+  ]
+}

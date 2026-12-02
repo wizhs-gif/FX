@@ -1,0 +1,16 @@
+{
+  "number": 3,
+  "name": "pink-paper-tile",
+  "note": "",
+  "files": [
+    {
+      "path": "ui/textures/pink-paper-tile.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": false,
+      "repeat": "xy"
+    }
+  ]
+}

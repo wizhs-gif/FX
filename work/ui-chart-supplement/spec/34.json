@@ -1,0 +1,23 @@
+{
+  "number": 34,
+  "name": "receipt",
+  "note": "",
+  "files": [
+    {
+      "path": "ui/frames/receipt-9slice.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": true,
+      "slice": [
+        16,
+        20,
+        16,
+        20
+      ],
+      "content_inset": 12,
+      "repeat": "9slice"
+    }
+  ]
+}

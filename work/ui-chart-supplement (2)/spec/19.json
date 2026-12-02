@@ -1,0 +1,23 @@
+{
+  "number": 19,
+  "name": "chart-surface",
+  "note": "",
+  "files": [
+    {
+      "path": "market/chart/chart-surface-9slice.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "content_inset": 8,
+      "repeat": "9slice"
+    }
+  ]
+}

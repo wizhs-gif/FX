@@ -1,0 +1,75 @@
+{
+  "number": 10,
+  "name": "button-secondary",
+  "note": "",
+  "files": [
+    {
+      "path": "ui/controls/button-secondary-idle.png",
+      "size": [
+        96,
+        40
+      ],
+      "alpha": true,
+      "slice": [
+        10,
+        8,
+        10,
+        8
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "idle"
+    },
+    {
+      "path": "ui/controls/button-secondary-hover.png",
+      "size": [
+        96,
+        40
+      ],
+      "alpha": true,
+      "slice": [
+        10,
+        8,
+        10,
+        8
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "hover"
+    },
+    {
+      "path": "ui/controls/button-secondary-pressed.png",
+      "size": [
+        96,
+        40
+      ],
+      "alpha": true,
+      "slice": [
+        10,
+        8,
+        10,
+        8
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "pressed"
+    },
+    {
+      "path": "ui/controls/button-secondary-disabled.png",
+      "size": [
+        96,
+        40
+      ],
+      "alpha": true,
+      "slice": [
+        10,
+        8,
+        10,
+        8
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "disabled"
+    }
+  ]
+}

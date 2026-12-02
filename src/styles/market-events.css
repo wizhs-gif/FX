@@ -1,0 +1,43 @@
+.market-event-popup { position: fixed; z-index: 18; top: 88px; right: 20px; width: 316px; max-width: calc(100vw - 24px); color: #56324c; background: #fff5f9; border: 2px solid #ed82ad; border-radius: 12px; box-shadow: 0 12px 36px #98466535, 4px 4px 0 #f4c2d8; overflow: hidden; animation: market-event-enter .2s ease-out; }
+.market-event-popup--danger { border-color: #c94779; }
+.market-event-popup__heading { display: flex; align-items: center; justify-content: space-between; padding: 2px 8px 2px 14px; min-height: 38px; background: #f9dbe9; font-size: 11px; letter-spacing: .08em; color: #97274f; }
+.market-event-popup__heading button { border: 0; background: transparent; color: #963f66; width: 36px; height: 36px; font-size: 24px; cursor: pointer; }
+.market-event-popup button:focus-visible, .event-feed button.event-row:focus-visible { outline: 3px solid #ba346e; outline-offset: -3px; }
+.market-event-popup__art { position: relative; aspect-ratio: 16/9; background: #f9d5e6; }
+.market-event-popup__art img { display: block; width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; }
+.market-event-popup__art > small { position: absolute; bottom: 5px; left: 7px; padding: 2px 5px; background: #fff7f2ed; color: #834c65; font-size: 9px; border-radius: 3px; }
+.market-event-popup__art-fallback { height: 100%; display: grid; place-content: center; gap: 6px; text-align: center; color: #b94b7e; font-size: 30px; }
+.market-event-popup__art-fallback span { font-size: 12px; }
+.market-event-popup__copy { padding: 12px 14px; }
+.market-event-popup h2 { margin: 0 0 7px; color: #692541; font-size: 17px; line-height: 1.35; }
+.market-event-popup p { margin: 0 0 10px; font-size: 12px; line-height: 1.65; color: #70445d; }
+.market-event-popup__tags { display: flex; flex-wrap: wrap; gap: 5px; }
+.market-event-popup__tags > span { display: inline-flex; align-items: center; gap: 4px; background: #fbe2ed; color: #833e60; border: 1px solid #f0bed3; border-radius: 4px; padding: 3px 5px; font-size: 10px; }
+.market-event-popup__tags .currency-icon { width: 18px; height: 18px; }
+.market-event-popup__status { display: block; margin-top: 8px; font-size: 10px; color: #97546e; }
+.market-event-popup footer { display: flex; justify-content: space-between; gap: 8px; padding: 9px 14px; font-size: 10px; background: #fce7f0; border-top: 1px solid #f0c6d8; }
+.event-feed button.event-row { width: 100%; text-align: left; color: inherit; font: inherit; cursor: pointer; background: transparent; border-width: 0 0 1px; border-radius: 0; }
+.event-feed button.event-row:hover { background: #fff2f8; }
+.event-feed .event-row em { display: block; margin-top: 4px; color: #b34578; font-size: 10px; font-style: normal; }
+@keyframes market-event-enter { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: translateY(0); } }
+.market-event-popup[data-reduced-motion="true"] { animation: none; }
+.market-event-popup--compact .market-event-popup__body { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 8px; padding: 10px; }
+.market-event-popup--compact .market-event-popup__art { width: 64px; height: 64px; aspect-ratio: 1; }
+.market-event-popup--compact .market-event-popup__art > small { display: none; }
+.market-event-popup--compact .market-event-popup__copy { padding: 0; }
+.market-event-popup--compact h2 { font-size: 14px; }
+.market-event-popup--compact p { font-size: 11px; }
+@media (max-width: 1100px) { .market-event-popup { width: 280px; right: 12px; } }
+@media (max-width: 620px) {
+  .market-event-popup { top: 112px; right: 12px; width: 366px; }
+  .market-event-popup__body { display: grid; grid-template-columns: 80px minmax(0, 1fr); gap: 10px; padding: 10px; }
+  .market-event-popup__art { width: 80px; height: 80px; aspect-ratio: 1; }
+  .market-event-popup__art > small { display: none; }
+  .market-event-popup__copy { padding: 0; }
+  .market-event-popup h2 { font-size: 14px; }
+  .market-event-popup p { font-size: 11px; margin-bottom: 7px; }
+  .market-event-popup__tags { gap: 3px; }
+  .market-event-popup__tags > span { font-size: 9px; padding: 2px 3px; }
+  .market-event-popup__status { font-size: 9px; }
+}
+@media (prefers-reduced-motion: reduce) { .market-event-popup { animation: none; } }

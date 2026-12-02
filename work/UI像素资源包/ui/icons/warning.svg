@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" shape-rendering="crispEdges" role="img" aria-label="warning">
+  <title>warning</title>
+  <path d="M10 2H14L23 20V22H1V20L10 2Z" fill="#431b42"/>
+  <path d="M11 5H13L20 19H4L11 5Z" fill="#cb4267"/>
+  <path d="M11 10H13V15H11ZM11 17H13V19H11Z" fill="#fff4f9"/>
+</svg>

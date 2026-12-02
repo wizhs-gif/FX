@@ -1,0 +1,33 @@
+{
+  "copied": [
+    "ui/logo-mark.svg",
+    "ui/icons/caret-down.svg",
+    "ui/icons/caret-up.svg",
+    "ui/icons/close.svg",
+    "ui/icons/lock.svg",
+    "ui/icons/mute.svg",
+    "ui/icons/pause.svg",
+    "ui/icons/play.svg",
+    "ui/icons/plus.svg",
+    "ui/icons/reset.svg",
+    "ui/icons/sound.svg",
+    "ui/icons/warning.svg",
+    "ui/overlays/scanlines.png",
+    "ui/textures/panel.webp",
+    "market/effects/chart-glow.png",
+    "market/effects/liquidation-flash.webp",
+    "market/effects/order-marker.svg",
+    "market/effects/price-pulse.webp",
+    "market/effects/volume-burst.webp",
+    "settlement/effects/day-stamp.svg",
+    "settlement/effects/debt-warning.webp",
+    "settlement/effects/failure.webp",
+    "settlement/effects/reward-particles.webp",
+    "settlement/effects/success.webp"
+  ],
+  "derived": {
+    "file": "ui/textures/panel-pink.webp",
+    "source": "work/UI像素资源包/ui/textures/panel.webp",
+    "method": "luminance to cream-pink palette; lossless; original preserved"
+  }
+}

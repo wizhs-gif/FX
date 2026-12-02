@@ -1,0 +1,10 @@
+from pathlib import Path
+p=Path(r'D:\FX\src\game\market.ts')
+s=p.read_text(encoding='utf-8')
+s=s.replace('function randomForPair(seed: Seed, pairIndex: number): number {', 'function randomForPair(seed: Seed, pairIndex: number, stepIndex: number): number {')
+s=s.replace('let value = seedToNumber(seed) ^ Math.imul(pairIndex + 1, 0x9e3779b9);', 'let value = seedToNumber(seed) ^ Math.imul(pairIndex + 1, 0x9e3779b9) ^ Math.imul(stepIndex + 1, 0x85ebca6b);')
+s=s.replace('function advancePrices(state: GameState): GameState["market"]["prices"] {', 'function advancePrices(state: GameState): GameState["market"]["prices"] {')
+s=s.replace('const randomMove = randomForPair(state.seed, pairIndex) * 2 - 1;', 'const randomMove = randomForPair(state.seed, pairIndex, state.market.stepIndex) * 2 - 1;')
+s=s.replace('prices = advancePrices({ ...state, market: { ...state.market, prices } });', 'prices = advancePrices({ ...state, market: { ...state.market, prices, stepIndex: state.market.stepIndex + interval } });')
+s=s.replace('prices: { ...prices },', 'prices: { ...prices },\n      stepIndex: state.market.stepIndex + intervalCount,')
+p.write_text(s,encoding='utf-8')

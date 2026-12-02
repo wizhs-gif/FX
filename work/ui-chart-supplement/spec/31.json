@@ -1,0 +1,15 @@
+{
+  "number": 31,
+  "name": "challenge-backdrop",
+  "note": "",
+  "files": [
+    {
+      "path": "ui/scenes/challenge-backdrop.webp",
+      "size": [
+        1280,
+        720
+      ],
+      "alpha": false
+    }
+  ]
+}

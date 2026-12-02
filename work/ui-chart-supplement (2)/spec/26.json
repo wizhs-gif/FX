@@ -1,0 +1,58 @@
+{
+  "number": 26,
+  "name": "price-labels",
+  "note": "",
+  "files": [
+    {
+      "path": "market/chart/price-label-up-9slice.png",
+      "size": [
+        96,
+        32
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        8,
+        8,
+        8
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "up"
+    },
+    {
+      "path": "market/chart/price-label-down-9slice.png",
+      "size": [
+        96,
+        32
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        8,
+        8,
+        8
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "down"
+    },
+    {
+      "path": "market/chart/price-label-neutral-9slice.png",
+      "size": [
+        96,
+        32
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        8,
+        8,
+        8
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "neutral"
+    }
+  ]
+}

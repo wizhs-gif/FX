@@ -1,0 +1,58 @@
+{
+  "number": 27,
+  "name": "position-labels",
+  "note": "",
+  "files": [
+    {
+      "path": "market/chart/position-label-long-9slice.png",
+      "size": [
+        112,
+        32
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        8,
+        12,
+        8
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "long"
+    },
+    {
+      "path": "market/chart/position-label-short-9slice.png",
+      "size": [
+        112,
+        32
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        8,
+        12,
+        8
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "short"
+    },
+    {
+      "path": "market/chart/position-label-liquidation-9slice.png",
+      "size": [
+        112,
+        32
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        8,
+        12,
+        8
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "liquidation"
+    }
+  ]
+}

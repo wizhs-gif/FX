@@ -1,0 +1,15 @@
+{
+  "number": 1,
+  "name": "trading-room",
+  "note": "",
+  "files": [
+    {
+      "path": "ui/scenes/trading-room.webp",
+      "size": [
+        1920,
+        1080
+      ],
+      "alpha": false
+    }
+  ]
+}

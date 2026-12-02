@@ -1,0 +1,75 @@
+{
+  "number": 9,
+  "name": "button-primary",
+  "note": "",
+  "files": [
+    {
+      "path": "ui/controls/button-primary-idle.png",
+      "size": [
+        144,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "idle"
+    },
+    {
+      "path": "ui/controls/button-primary-hover.png",
+      "size": [
+        144,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "hover"
+    },
+    {
+      "path": "ui/controls/button-primary-pressed.png",
+      "size": [
+        144,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "pressed"
+    },
+    {
+      "path": "ui/controls/button-primary-disabled.png",
+      "size": [
+        144,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "disabled"
+    }
+  ]
+}

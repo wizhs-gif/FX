@@ -1,0 +1,143 @@
+{
+  "number": 11,
+  "name": "trade-direction-buttons",
+  "note": "",
+  "files": [
+    {
+      "path": "ui/controls/button-long-idle.png",
+      "size": [
+        144,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "long-idle"
+    },
+    {
+      "path": "ui/controls/button-long-hover.png",
+      "size": [
+        144,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "long-hover"
+    },
+    {
+      "path": "ui/controls/button-long-pressed.png",
+      "size": [
+        144,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "long-pressed"
+    },
+    {
+      "path": "ui/controls/button-long-disabled.png",
+      "size": [
+        144,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "long-disabled"
+    },
+    {
+      "path": "ui/controls/button-short-idle.png",
+      "size": [
+        144,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "short-idle"
+    },
+    {
+      "path": "ui/controls/button-short-hover.png",
+      "size": [
+        144,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "short-hover"
+    },
+    {
+      "path": "ui/controls/button-short-pressed.png",
+      "size": [
+        144,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "short-pressed"
+    },
+    {
+      "path": "ui/controls/button-short-disabled.png",
+      "size": [
+        144,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "short-disabled"
+    }
+  ]
+}

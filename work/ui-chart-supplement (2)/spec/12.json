@@ -1,0 +1,75 @@
+{
+  "number": 12,
+  "name": "choice-states",
+  "note": "",
+  "files": [
+    {
+      "path": "ui/controls/choice-idle-9slice.png",
+      "size": [
+        112,
+        64
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 8,
+      "repeat": "9slice",
+      "state": "idle"
+    },
+    {
+      "path": "ui/controls/choice-hover-9slice.png",
+      "size": [
+        112,
+        64
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 8,
+      "repeat": "9slice",
+      "state": "hover"
+    },
+    {
+      "path": "ui/controls/choice-selected-9slice.png",
+      "size": [
+        112,
+        64
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 8,
+      "repeat": "9slice",
+      "state": "selected"
+    },
+    {
+      "path": "ui/controls/choice-disabled-9slice.png",
+      "size": [
+        112,
+        64
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 8,
+      "repeat": "9slice",
+      "state": "disabled"
+    }
+  ]
+}

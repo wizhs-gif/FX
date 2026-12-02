@@ -1,0 +1,1527 @@
+{
+  "source": "work/ui-chart-supplement (2)",
+  "files": [
+    {
+      "group": 1,
+      "path": "ui/scenes/trading-room.webp",
+      "size": [
+        1920,
+        1080
+      ],
+      "alpha": false,
+      "mode": "RGB",
+      "status": "integrated"
+    },
+    {
+      "group": 2,
+      "path": "ui/scenes/portrait-room.webp",
+      "size": [
+        384,
+        448
+      ],
+      "alpha": false,
+      "mode": "RGB",
+      "status": "integrated"
+    },
+    {
+      "group": 3,
+      "path": "ui/textures/pink-paper-tile.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": false,
+      "repeat": "xy",
+      "mode": "RGB",
+      "status": "integrated"
+    },
+    {
+      "group": 4,
+      "path": "ui/frames/card-paper-9slice.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha": true,
+      "slice": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "content_inset": 12,
+      "repeat": "9slice",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 5,
+      "path": "ui/frames/dialog-paper-9slice.png",
+      "size": [
+        144,
+        144
+      ],
+      "alpha": true,
+      "slice": [
+        28,
+        28,
+        28,
+        28
+      ],
+      "content_inset": 16,
+      "repeat": "9slice",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 6,
+      "path": "ui/frames/dialogue-9slice.png",
+      "size": [
+        128,
+        96
+      ],
+      "alpha": true,
+      "slice": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "content_inset": 10,
+      "repeat": "9slice",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 6,
+      "path": "ui/frames/dialogue-tail.png",
+      "size": [
+        20,
+        16
+      ],
+      "alpha": true,
+      "anchor": "right-center",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 7,
+      "path": "ui/frames/risk-safe-9slice.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha": true,
+      "slice": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "content_inset": 10,
+      "repeat": "9slice",
+      "state": "safe",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 7,
+      "path": "ui/frames/risk-warning-9slice.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha": true,
+      "slice": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "content_inset": 10,
+      "repeat": "9slice",
+      "state": "warning",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 7,
+      "path": "ui/frames/risk-danger-9slice.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha": true,
+      "slice": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "content_inset": 10,
+      "repeat": "9slice",
+      "state": "danger",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 8,
+      "path": "ui/frames/notice-normal-9slice.png",
+      "size": [
+        128,
+        96
+      ],
+      "alpha": true,
+      "slice": [
+        20,
+        16,
+        20,
+        16
+      ],
+      "content_inset": 12,
+      "repeat": "9slice",
+      "state": "normal",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 8,
+      "path": "ui/frames/notice-warning-9slice.png",
+      "size": [
+        128,
+        96
+      ],
+      "alpha": true,
+      "slice": [
+        20,
+        16,
+        20,
+        16
+      ],
+      "content_inset": 12,
+      "repeat": "9slice",
+      "state": "warning",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 9,
+      "path": "ui/controls/button-primary-idle.png",
+      "size": [
+        144,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "idle",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 9,
+      "path": "ui/controls/button-primary-hover.png",
+      "size": [
+        144,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "hover",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 9,
+      "path": "ui/controls/button-primary-pressed.png",
+      "size": [
+        144,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "pressed",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 9,
+      "path": "ui/controls/button-primary-disabled.png",
+      "size": [
+        144,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "disabled",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 10,
+      "path": "ui/controls/button-secondary-idle.png",
+      "size": [
+        96,
+        40
+      ],
+      "alpha": true,
+      "slice": [
+        10,
+        8,
+        10,
+        8
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "idle",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 10,
+      "path": "ui/controls/button-secondary-hover.png",
+      "size": [
+        96,
+        40
+      ],
+      "alpha": true,
+      "slice": [
+        10,
+        8,
+        10,
+        8
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "hover",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 10,
+      "path": "ui/controls/button-secondary-pressed.png",
+      "size": [
+        96,
+        40
+      ],
+      "alpha": true,
+      "slice": [
+        10,
+        8,
+        10,
+        8
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "pressed",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 10,
+      "path": "ui/controls/button-secondary-disabled.png",
+      "size": [
+        96,
+        40
+      ],
+      "alpha": true,
+      "slice": [
+        10,
+        8,
+        10,
+        8
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "disabled",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 11,
+      "path": "ui/controls/button-long-idle.png",
+      "size": [
+        144,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "long-idle",
+      "mode": "RGBA",
+      "status": "integrated",
+      "adjustment": "Removed small decorative strokes from direction button; border and state colors retained"
+    },
+    {
+      "group": 11,
+      "path": "ui/controls/button-long-hover.png",
+      "size": [
+        144,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "long-hover",
+      "mode": "RGBA",
+      "status": "integrated",
+      "adjustment": "Removed small decorative strokes from direction button; border and state colors retained"
+    },
+    {
+      "group": 11,
+      "path": "ui/controls/button-long-pressed.png",
+      "size": [
+        144,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "long-pressed",
+      "mode": "RGBA",
+      "status": "integrated",
+      "adjustment": "Removed small decorative strokes from direction button; border and state colors retained"
+    },
+    {
+      "group": 11,
+      "path": "ui/controls/button-long-disabled.png",
+      "size": [
+        144,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "long-disabled",
+      "mode": "RGBA",
+      "status": "integrated",
+      "adjustment": "Removed small decorative strokes from direction button; border and state colors retained"
+    },
+    {
+      "group": 11,
+      "path": "ui/controls/button-short-idle.png",
+      "size": [
+        144,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "short-idle",
+      "mode": "RGBA",
+      "status": "integrated",
+      "adjustment": "Removed small decorative strokes from direction button; border and state colors retained"
+    },
+    {
+      "group": 11,
+      "path": "ui/controls/button-short-hover.png",
+      "size": [
+        144,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "short-hover",
+      "mode": "RGBA",
+      "status": "integrated",
+      "adjustment": "Removed small decorative strokes from direction button; border and state colors retained"
+    },
+    {
+      "group": 11,
+      "path": "ui/controls/button-short-pressed.png",
+      "size": [
+        144,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "short-pressed",
+      "mode": "RGBA",
+      "status": "integrated",
+      "adjustment": "Removed small decorative strokes from direction button; border and state colors retained"
+    },
+    {
+      "group": 11,
+      "path": "ui/controls/button-short-disabled.png",
+      "size": [
+        144,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "short-disabled",
+      "mode": "RGBA",
+      "status": "integrated",
+      "adjustment": "Removed small decorative strokes from direction button; border and state colors retained"
+    },
+    {
+      "group": 12,
+      "path": "ui/controls/choice-idle-9slice.png",
+      "size": [
+        112,
+        64
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 8,
+      "repeat": "9slice",
+      "state": "idle",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 12,
+      "path": "ui/controls/choice-hover-9slice.png",
+      "size": [
+        112,
+        64
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 8,
+      "repeat": "9slice",
+      "state": "hover",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 12,
+      "path": "ui/controls/choice-selected-9slice.png",
+      "size": [
+        112,
+        64
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 8,
+      "repeat": "9slice",
+      "state": "selected",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 12,
+      "path": "ui/controls/choice-disabled-9slice.png",
+      "size": [
+        112,
+        64
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 8,
+      "repeat": "9slice",
+      "state": "disabled",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 13,
+      "path": "ui/controls/input-idle-9slice.png",
+      "size": [
+        160,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 10,
+      "repeat": "9slice",
+      "state": "idle",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 13,
+      "path": "ui/controls/input-focus-9slice.png",
+      "size": [
+        160,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 10,
+      "repeat": "9slice",
+      "state": "focus",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 13,
+      "path": "ui/controls/input-error-9slice.png",
+      "size": [
+        160,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 10,
+      "repeat": "9slice",
+      "state": "error",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 13,
+      "path": "ui/controls/input-disabled-9slice.png",
+      "size": [
+        160,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 10,
+      "repeat": "9slice",
+      "state": "disabled",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 14,
+      "path": "ui/controls/select-idle-9slice.png",
+      "size": [
+        128,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "content_inset": 8,
+      "repeat": "9slice",
+      "state": "idle",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 14,
+      "path": "ui/controls/select-focus-9slice.png",
+      "size": [
+        128,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "content_inset": 8,
+      "repeat": "9slice",
+      "state": "focus",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 14,
+      "path": "ui/controls/select-disabled-9slice.png",
+      "size": [
+        128,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "content_inset": 8,
+      "repeat": "9slice",
+      "state": "disabled",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 14,
+      "path": "ui/controls/select-menu-9slice.png",
+      "size": [
+        128,
+        96
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "content_inset": 8,
+      "repeat": "9slice",
+      "mode": "RGBA",
+      "status": "reserved",
+      "reason": "Native select popup retained"
+    },
+    {
+      "group": 15,
+      "path": "ui/controls/slider-track.png",
+      "size": [
+        96,
+        8
+      ],
+      "alpha": true,
+      "slice": [
+        4,
+        0,
+        4,
+        0
+      ],
+      "content_inset": 0,
+      "repeat": "x",
+      "mode": "RGBA",
+      "status": "reserved",
+      "reason": "No slider control in the current game"
+    },
+    {
+      "group": 15,
+      "path": "ui/controls/slider-fill.png",
+      "size": [
+        8,
+        4
+      ],
+      "alpha": false,
+      "repeat": "x",
+      "mode": "RGBA",
+      "status": "reserved",
+      "reason": "No slider control in the current game"
+    },
+    {
+      "group": 15,
+      "path": "ui/controls/slider-thumb-idle.png",
+      "size": [
+        20,
+        24
+      ],
+      "alpha": true,
+      "anchor": "center",
+      "state": "idle",
+      "mode": "RGBA",
+      "status": "reserved",
+      "reason": "No slider control in the current game"
+    },
+    {
+      "group": 15,
+      "path": "ui/controls/slider-thumb-focus.png",
+      "size": [
+        20,
+        24
+      ],
+      "alpha": true,
+      "anchor": "center",
+      "state": "focus",
+      "mode": "RGBA",
+      "status": "reserved",
+      "reason": "No slider control in the current game"
+    },
+    {
+      "group": 15,
+      "path": "ui/controls/slider-thumb-disabled.png",
+      "size": [
+        20,
+        24
+      ],
+      "alpha": true,
+      "anchor": "center",
+      "state": "disabled",
+      "mode": "RGBA",
+      "status": "reserved",
+      "reason": "No slider control in the current game"
+    },
+    {
+      "group": 16,
+      "path": "ui/controls/progress-track.png",
+      "size": [
+        128,
+        16
+      ],
+      "alpha": true,
+      "slice": [
+        8,
+        0,
+        8,
+        0
+      ],
+      "content_inset": 0,
+      "repeat": "x",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 16,
+      "path": "ui/controls/progress-fill-pink.png",
+      "size": [
+        8,
+        8
+      ],
+      "alpha": true,
+      "repeat": "x",
+      "state": "pink",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 16,
+      "path": "ui/controls/progress-fill-mint.png",
+      "size": [
+        8,
+        8
+      ],
+      "alpha": true,
+      "repeat": "x",
+      "state": "mint",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 16,
+      "path": "ui/controls/progress-fill-warning.png",
+      "size": [
+        8,
+        8
+      ],
+      "alpha": true,
+      "repeat": "x",
+      "state": "warning",
+      "mode": "RGBA",
+      "status": "reserved",
+      "reason": "Reserved for a future visual countdown bar"
+    },
+    {
+      "group": 17,
+      "path": "ui/controls/scroll-track.png",
+      "size": [
+        8,
+        32
+      ],
+      "alpha": true,
+      "slice": [
+        0,
+        4,
+        0,
+        4
+      ],
+      "content_inset": 0,
+      "repeat": "y",
+      "state": "track",
+      "mode": "RGBA",
+      "status": "reserved",
+      "reason": "Native scrollbars retained"
+    },
+    {
+      "group": 17,
+      "path": "ui/controls/scroll-thumb-idle.png",
+      "size": [
+        8,
+        32
+      ],
+      "alpha": true,
+      "slice": [
+        0,
+        4,
+        0,
+        4
+      ],
+      "content_inset": 0,
+      "repeat": "y",
+      "state": "idle",
+      "mode": "RGBA",
+      "status": "reserved",
+      "reason": "Native scrollbars retained"
+    },
+    {
+      "group": 17,
+      "path": "ui/controls/scroll-thumb-hover.png",
+      "size": [
+        8,
+        32
+      ],
+      "alpha": true,
+      "slice": [
+        0,
+        4,
+        0,
+        4
+      ],
+      "content_inset": 0,
+      "repeat": "y",
+      "state": "hover",
+      "mode": "RGBA",
+      "status": "reserved",
+      "reason": "Native scrollbars retained"
+    },
+    {
+      "group": 18,
+      "path": "ui/controls/tooltip-9slice.png",
+      "size": [
+        96,
+        64
+      ],
+      "alpha": true,
+      "slice": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "content_inset": 6,
+      "repeat": "9slice",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 18,
+      "path": "ui/controls/badge-9slice.png",
+      "size": [
+        80,
+        32
+      ],
+      "alpha": true,
+      "slice": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "content_inset": 6,
+      "repeat": "9slice",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 19,
+      "path": "market/chart/chart-surface-9slice.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "content_inset": 8,
+      "repeat": "9slice",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 20,
+      "path": "market/chart/chart-grid-tile.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha": true,
+      "repeat": "xy",
+      "mode": "RGBA",
+      "status": "reserved",
+      "reason": "Grid reference only; keep clean data-driven grid"
+    },
+    {
+      "group": 21,
+      "path": "market/chart/candle-up-top.png",
+      "size": [
+        8,
+        2
+      ],
+      "alpha": false,
+      "state": "top",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 21,
+      "path": "market/chart/candle-up-middle.png",
+      "size": [
+        8,
+        1
+      ],
+      "alpha": false,
+      "repeat": "y",
+      "state": "middle",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 21,
+      "path": "market/chart/candle-up-bottom.png",
+      "size": [
+        8,
+        2
+      ],
+      "alpha": false,
+      "state": "bottom",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 22,
+      "path": "market/chart/candle-down-top.png",
+      "size": [
+        8,
+        2
+      ],
+      "alpha": false,
+      "state": "top",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 22,
+      "path": "market/chart/candle-down-middle.png",
+      "size": [
+        8,
+        1
+      ],
+      "alpha": false,
+      "repeat": "y",
+      "state": "middle",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 22,
+      "path": "market/chart/candle-down-bottom.png",
+      "size": [
+        8,
+        2
+      ],
+      "alpha": false,
+      "state": "bottom",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 23,
+      "path": "market/chart/wick-up.png",
+      "size": [
+        1,
+        1
+      ],
+      "alpha": false,
+      "repeat": "y",
+      "state": "up",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 23,
+      "path": "market/chart/wick-down.png",
+      "size": [
+        1,
+        1
+      ],
+      "alpha": false,
+      "repeat": "y",
+      "state": "down",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 24,
+      "path": "market/chart/volume-up-cap.png",
+      "size": [
+        8,
+        2
+      ],
+      "alpha": false,
+      "state": "cap",
+      "mode": "RGBA",
+      "status": "reserved",
+      "reason": "Volume data not implemented"
+    },
+    {
+      "group": 24,
+      "path": "market/chart/volume-up-middle.png",
+      "size": [
+        8,
+        1
+      ],
+      "alpha": false,
+      "repeat": "y",
+      "state": "middle",
+      "mode": "RGBA",
+      "status": "reserved",
+      "reason": "Volume data not implemented"
+    },
+    {
+      "group": 24,
+      "path": "market/chart/volume-up-base.png",
+      "size": [
+        8,
+        1
+      ],
+      "alpha": false,
+      "state": "base",
+      "mode": "RGBA",
+      "status": "reserved",
+      "reason": "Volume data not implemented"
+    },
+    {
+      "group": 25,
+      "path": "market/chart/volume-down-cap.png",
+      "size": [
+        8,
+        2
+      ],
+      "alpha": false,
+      "state": "cap",
+      "mode": "RGBA",
+      "status": "reserved",
+      "reason": "Volume data not implemented"
+    },
+    {
+      "group": 25,
+      "path": "market/chart/volume-down-middle.png",
+      "size": [
+        8,
+        1
+      ],
+      "alpha": false,
+      "repeat": "y",
+      "state": "middle",
+      "mode": "RGBA",
+      "status": "reserved",
+      "reason": "Volume data not implemented"
+    },
+    {
+      "group": 25,
+      "path": "market/chart/volume-down-base.png",
+      "size": [
+        8,
+        1
+      ],
+      "alpha": false,
+      "state": "base",
+      "mode": "RGBA",
+      "status": "reserved",
+      "reason": "Volume data not implemented"
+    },
+    {
+      "group": 26,
+      "path": "market/chart/price-label-up-9slice.png",
+      "size": [
+        96,
+        32
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        8,
+        8,
+        8
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "up",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 26,
+      "path": "market/chart/price-label-down-9slice.png",
+      "size": [
+        96,
+        32
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        8,
+        8,
+        8
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "down",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 26,
+      "path": "market/chart/price-label-neutral-9slice.png",
+      "size": [
+        96,
+        32
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        8,
+        8,
+        8
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "neutral",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 27,
+      "path": "market/chart/position-label-long-9slice.png",
+      "size": [
+        112,
+        32
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        8,
+        12,
+        8
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "long",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 27,
+      "path": "market/chart/position-label-short-9slice.png",
+      "size": [
+        112,
+        32
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        8,
+        12,
+        8
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "short",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 27,
+      "path": "market/chart/position-label-liquidation-9slice.png",
+      "size": [
+        112,
+        32
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        8,
+        12,
+        8
+      ],
+      "content_inset": 4,
+      "repeat": "9slice",
+      "state": "liquidation",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 28,
+      "path": "ui/frames/position-long-9slice.png",
+      "size": [
+        144,
+        64
+      ],
+      "alpha": true,
+      "slice": [
+        20,
+        12,
+        12,
+        12
+      ],
+      "content_inset": 10,
+      "repeat": "9slice",
+      "state": "long",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 28,
+      "path": "ui/frames/position-short-9slice.png",
+      "size": [
+        144,
+        64
+      ],
+      "alpha": true,
+      "slice": [
+        20,
+        12,
+        12,
+        12
+      ],
+      "content_inset": 10,
+      "repeat": "9slice",
+      "state": "short",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 29,
+      "path": "ui/states/empty-market.png",
+      "size": [
+        128,
+        96
+      ],
+      "alpha": true,
+      "anchor": "center",
+      "state": "market",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 29,
+      "path": "ui/states/empty-ledger.png",
+      "size": [
+        128,
+        96
+      ],
+      "alpha": true,
+      "anchor": "center",
+      "state": "ledger",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 29,
+      "path": "ui/states/empty-image.png",
+      "size": [
+        128,
+        96
+      ],
+      "alpha": true,
+      "anchor": "center",
+      "state": "image",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 30,
+      "path": "ui/scenes/pause-room.webp",
+      "size": [
+        1280,
+        720
+      ],
+      "alpha": false,
+      "mode": "RGB",
+      "status": "integrated"
+    },
+    {
+      "group": 31,
+      "path": "ui/scenes/challenge-backdrop.webp",
+      "size": [
+        1280,
+        720
+      ],
+      "alpha": false,
+      "mode": "RGB",
+      "status": "integrated"
+    },
+    {
+      "group": 32,
+      "path": "ui/scenes/failure-room.webp",
+      "size": [
+        1280,
+        720
+      ],
+      "alpha": false,
+      "mode": "RGB",
+      "status": "reserved",
+      "reason": "Retired from ending after visual review; exhausted Kurumi and clean final statement replace scene lines"
+    },
+    {
+      "group": 33,
+      "path": "ui/scenes/settlement-desk.webp",
+      "size": [
+        1280,
+        720
+      ],
+      "alpha": false,
+      "mode": "RGB",
+      "status": "reserved",
+      "reason": "Retired from settlement after visual review; character and clean ledger replace oversized desk props"
+    },
+    {
+      "group": 34,
+      "path": "ui/frames/receipt-9slice.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": true,
+      "slice": [
+        16,
+        20,
+        16,
+        20
+      ],
+      "content_inset": 12,
+      "repeat": "9slice",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 35,
+      "path": "ui/frames/bar-top-9slice.png",
+      "size": [
+        128,
+        64
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 8,
+      "repeat": "9slice",
+      "state": "top",
+      "mode": "RGBA",
+      "status": "integrated"
+    },
+    {
+      "group": 35,
+      "path": "ui/frames/bar-status-9slice.png",
+      "size": [
+        128,
+        64
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "content_inset": 8,
+      "repeat": "9slice",
+      "state": "status",
+      "mode": "RGBA",
+      "status": "integrated"
+    }
+  ]
+}

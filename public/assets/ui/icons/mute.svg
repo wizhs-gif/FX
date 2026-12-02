@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" shape-rendering="crispEdges" role="img" aria-label="mute">
+  <title>mute</title>
+  <path d="M3 9H7L12 4H14V20H12L7 15H3V9Z" fill="#431b42"/>
+  <path d="M5 11H8L12 7V17L8 13H5V11Z" fill="#ffc6df"/>
+  <path d="M16 7L21 17L19 18L14 8L16 7Z" fill="#431b42"/>
+  <path d="M17 7L22 17L20 18L15 8L17 7Z" fill="#cb4267"/>
+</svg>

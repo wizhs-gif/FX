@@ -1,0 +1,41 @@
+{
+  "number": 28,
+  "name": "position-strips",
+  "note": "",
+  "files": [
+    {
+      "path": "ui/frames/position-long-9slice.png",
+      "size": [
+        144,
+        64
+      ],
+      "alpha": true,
+      "slice": [
+        20,
+        12,
+        12,
+        12
+      ],
+      "content_inset": 10,
+      "repeat": "9slice",
+      "state": "long"
+    },
+    {
+      "path": "ui/frames/position-short-9slice.png",
+      "size": [
+        144,
+        64
+      ],
+      "alpha": true,
+      "slice": [
+        20,
+        12,
+        12,
+        12
+      ],
+      "content_inset": 10,
+      "repeat": "9slice",
+      "state": "short"
+    }
+  ]
+}

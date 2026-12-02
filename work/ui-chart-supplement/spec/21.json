@@ -1,0 +1,35 @@
+{
+  "number": 21,
+  "name": "candle-up",
+  "note": "Skin only; actual OHLC remains Canvas-driven.",
+  "files": [
+    {
+      "path": "market/chart/candle-up-top.png",
+      "size": [
+        8,
+        2
+      ],
+      "alpha": false,
+      "state": "top"
+    },
+    {
+      "path": "market/chart/candle-up-middle.png",
+      "size": [
+        8,
+        1
+      ],
+      "alpha": false,
+      "repeat": "y",
+      "state": "middle"
+    },
+    {
+      "path": "market/chart/candle-up-bottom.png",
+      "size": [
+        8,
+        2
+      ],
+      "alpha": false,
+      "state": "bottom"
+    }
+  ]
+}

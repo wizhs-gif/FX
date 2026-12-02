@@ -1,0 +1,15 @@
+{
+  "number": 32,
+  "name": "failure-room",
+  "note": "",
+  "files": [
+    {
+      "path": "ui/scenes/failure-room.webp",
+      "size": [
+        1280,
+        720
+      ],
+      "alpha": false
+    }
+  ]
+}

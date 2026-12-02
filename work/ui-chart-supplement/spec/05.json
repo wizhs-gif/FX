@@ -1,0 +1,23 @@
+{
+  "number": 5,
+  "name": "dialog-paper-9slice",
+  "note": "",
+  "files": [
+    {
+      "path": "ui/frames/dialog-paper-9slice.png",
+      "size": [
+        144,
+        144
+      ],
+      "alpha": true,
+      "slice": [
+        28,
+        28,
+        28,
+        28
+      ],
+      "content_inset": 16,
+      "repeat": "9slice"
+    }
+  ]
+}

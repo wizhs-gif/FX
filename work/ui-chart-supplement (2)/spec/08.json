@@ -1,0 +1,41 @@
+{
+  "number": 8,
+  "name": "notice-frames",
+  "note": "",
+  "files": [
+    {
+      "path": "ui/frames/notice-normal-9slice.png",
+      "size": [
+        128,
+        96
+      ],
+      "alpha": true,
+      "slice": [
+        20,
+        16,
+        20,
+        16
+      ],
+      "content_inset": 12,
+      "repeat": "9slice",
+      "state": "normal"
+    },
+    {
+      "path": "ui/frames/notice-warning-9slice.png",
+      "size": [
+        128,
+        96
+      ],
+      "alpha": true,
+      "slice": [
+        20,
+        16,
+        20,
+        16
+      ],
+      "content_inset": 12,
+      "repeat": "9slice",
+      "state": "warning"
+    }
+  ]
+}

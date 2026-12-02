@@ -1,0 +1,58 @@
+{
+  "number": 7,
+  "name": "risk-frames",
+  "note": "",
+  "files": [
+    {
+      "path": "ui/frames/risk-safe-9slice.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha": true,
+      "slice": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "content_inset": 10,
+      "repeat": "9slice",
+      "state": "safe"
+    },
+    {
+      "path": "ui/frames/risk-warning-9slice.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha": true,
+      "slice": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "content_inset": 10,
+      "repeat": "9slice",
+      "state": "warning"
+    },
+    {
+      "path": "ui/frames/risk-danger-9slice.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha": true,
+      "slice": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "content_inset": 10,
+      "repeat": "9slice",
+      "state": "danger"
+    }
+  ]
+}

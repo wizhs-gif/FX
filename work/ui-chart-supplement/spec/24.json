@@ -1,0 +1,35 @@
+{
+  "number": 24,
+  "name": "volume-up",
+  "note": "Skin reserve only. Do not render until real volume data and aggregation rules exist.",
+  "files": [
+    {
+      "path": "market/chart/volume-up-cap.png",
+      "size": [
+        8,
+        2
+      ],
+      "alpha": false,
+      "state": "cap"
+    },
+    {
+      "path": "market/chart/volume-up-middle.png",
+      "size": [
+        8,
+        1
+      ],
+      "alpha": false,
+      "repeat": "y",
+      "state": "middle"
+    },
+    {
+      "path": "market/chart/volume-up-base.png",
+      "size": [
+        8,
+        1
+      ],
+      "alpha": false,
+      "state": "base"
+    }
+  ]
+}

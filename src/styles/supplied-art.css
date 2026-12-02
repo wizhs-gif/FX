@@ -1,0 +1,45 @@
+/* Supplied pixel art: the data and controls stay above decorative surfaces. */
+:root { --ui-panel-art: url('/assets/ui/textures/panel-pink.webp'); --ui-scanlines-art: url('/assets/ui/overlays/scanlines.png'); }
+.game-shell { background-image: radial-gradient(ellipse at 80% 0, #ffd6e9 0, transparent 48%), radial-gradient(ellipse at 0 60%, #f2e5fc 0, transparent 45%), var(--ui-panel-art); background-size: auto, auto, 512px 512px; }
+.game-card { background-color: #fff8fc; background-image: linear-gradient(#fffafdbe, #fffafddd), var(--ui-panel-art); background-size: auto, 256px 256px; border-radius: 3px; border-width: 2px; box-shadow: 3px 3px 0 #efc8dc80; }
+.game-brand__mark { display: inline-flex; align-items: center; justify-content: center; background: transparent; border: 0; box-shadow: none; transform: none; }
+.game-brand__mark img { width: 48px; height: 48px; image-rendering: pixelated; }
+.ui-pixel-icon { display: inline-block; width: 18px; height: 18px; flex: none; vertical-align: middle; image-rendering: pixelated; margin-inline-end: 5px; object-fit: contain; }
+.trend .ui-pixel-icon { width: 20px; height: 20px; margin: 0; }
+.game-status > span:first-child { display: inline-flex; align-items: center; }
+.market-event-popup__heading button .ui-pixel-icon { margin: 0; }
+.market-fx__alert-mark .ui-pixel-icon { width: 34px; height: 34px; margin: 0; }
+.game-actions button, .trade-button, .primary-button, .secondary-button, .chart-toolbar button, .settlement-repayment button { border-radius: 2px; box-shadow: 2px 2px 0 #d68dbb50; }
+.game-actions button:active, .trade-button:active, .primary-button:active, .secondary-button:active { box-shadow: none; }
+.asset-effect { display: block; width: 100%; pointer-events: none; overflow: hidden; image-rendering: pixelated; }
+.asset-effect * { pointer-events: none; }
+.asset-effect > .frame-animation { display: block; width: 100%; height: 100%; background: none; }
+.asset-effect .frame-animation__sprite { image-rendering: pixelated; }
+.chart-live-price { display: inline-flex; align-items: center; gap: 7px; }
+.chart-price-pulse { width: 32px; flex: none; }
+.chart-surface { background: #fffafd; --line: rgba(173, 126, 153, .14); }
+.chart-wrap { position: relative; isolation: isolate; background: none; }
+.chart-event-burst { position: absolute; width: 110px; right: 82px; top: 25%; z-index: 1; opacity: .65; }
+.chart-entry-legend { display: inline-flex; align-items: center; gap: 5px; }
+.chart-entry-legend img { width: 24px; height: 24px; image-rendering: pixelated; }
+.chart-entry-legend img[data-side="short"] { transform: rotate(180deg); }
+.chart-card::after { content: ''; display: block; pointer-events: none; height: 3px; opacity: .3; background-image: var(--ui-scanlines-art); background-size: 256px 256px; }
+.settlement-card { position: relative; isolation: isolate; max-height: calc(100dvh - 40px); overflow-y: auto; }
+.settlement-card > :not(.settlement-art) { position: relative; z-index: 1; }
+.settlement-art { position: absolute; z-index: 0; inset: 0; pointer-events: none; overflow: hidden; opacity: .48; }
+.settlement-art > .asset-effect { position: absolute; top: 0; width: 100%; }
+.settlement-art .settlement-art__particles { width: 200px; left: calc(50% - 100px); top: 25px; }
+.settlement-day-stamp { position: relative; display: inline-grid; place-items: center; width: 150px; height: 60px; flex: none; }
+.settlement-day-stamp img { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; }
+.settlement-day-stamp b { position: relative; color: #8e275b; font: 800 16px Consolas, monospace; }
+.settlement-debt-art { display: flex; justify-content: center; align-items: center; margin: 8px 17px 0; min-height: 42px; color: #925016; font-size: 11px; }
+.settlement-debt-art > .asset-effect { width: 130px; position: absolute; inset: 0 auto 0 50%; transform: translateX(-50%); opacity: .6; }
+.settlement-debt-art > span { position: relative; z-index: 1; }
+.trade-feedback__asset { position: absolute; z-index: 1; width: min(920px, 118vw); top: -75px; left: 50%; transform: translateX(-50%); opacity: .9; }
+.trade-feedback__asset-particles { position: absolute; z-index: 1; width: min(500px, 90vw); top: -75px; left: 50%; transform: translateX(-50%); }
+.trade-feedback[data-placement="settlement"] .asset-effect { display: none; }
+.trade-feedback[data-motion="reduced"] .trade-feedback__asset { opacity: .35; }
+.end-card { position: relative; isolation: isolate; overflow: hidden; }
+.end-card > :not(.end-art) { position: relative; z-index: 1; }
+.end-art { position: absolute; inset: 0; opacity: .4; pointer-events: none; }
+@media (max-width: 620px) { .settlement-day-stamp { width: 110px; height: 44px; }.settlement-day-stamp b { font-size: 13px; }.settlement-result { flex-wrap: wrap; }.chart-price-pulse { width: 24px; }.chart-event-burst { width: 80px; }.trade-feedback__asset { top: -20px; } }

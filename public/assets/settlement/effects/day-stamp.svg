@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="256" viewBox="0 0 640 256" fill="none" shape-rendering="crispEdges">
+  <title>Blank day stamp frame</title>
+  <path d="M48 32H592V40H608V56H616V200H608V216H592V224H48V216H32V200H24V56H32V40H48Z" stroke="#431b42" stroke-width="8"/>
+  <path d="M52 44H588V52H596V60H604V196H596V204H588V212H52V204H44V196H36V60H44V52H52Z" stroke="#e54394" stroke-width="8"/>
+  <path d="M72 68H568M72 188H568" stroke="#e54394" stroke-width="4" stroke-dasharray="16 12"/>
+  <path d="M76 76H80V96H76ZM560 76H564V96H560ZM76 160H80V180H76ZM560 160H564V180H560Z" fill="#431b42"/>
+  <path d="M94 100H98V156H94ZM542 100H546V156H542Z" fill="#ffc6df"/>
+  <path d="M56 56H104V60H56ZM536 196H584V200H536Z" fill="#76d9c5"/>
+</svg>

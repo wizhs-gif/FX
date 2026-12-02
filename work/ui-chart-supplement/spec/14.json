@@ -1,0 +1,74 @@
+{
+  "number": 14,
+  "name": "select-states",
+  "note": "",
+  "files": [
+    {
+      "path": "ui/controls/select-idle-9slice.png",
+      "size": [
+        128,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "content_inset": 8,
+      "repeat": "9slice",
+      "state": "idle"
+    },
+    {
+      "path": "ui/controls/select-focus-9slice.png",
+      "size": [
+        128,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "content_inset": 8,
+      "repeat": "9slice",
+      "state": "focus"
+    },
+    {
+      "path": "ui/controls/select-disabled-9slice.png",
+      "size": [
+        128,
+        48
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "content_inset": 8,
+      "repeat": "9slice",
+      "state": "disabled"
+    },
+    {
+      "path": "ui/controls/select-menu-9slice.png",
+      "size": [
+        128,
+        96
+      ],
+      "alpha": true,
+      "slice": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "content_inset": 8,
+      "repeat": "9slice"
+    }
+  ]
+}

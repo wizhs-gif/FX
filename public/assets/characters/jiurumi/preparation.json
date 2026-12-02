@@ -1,0 +1,107 @@
+{
+  "source": "C:\\Users\\Administrator\\Documents\\ChatGPT\\FX战士久留美：最后一笔\\久留美-像素美术资源包-v3-Image2\\image2-pixel\\character",
+  "crop": [
+    0,
+    160,
+    512,
+    608
+  ],
+  "size": [
+    512,
+    448
+  ],
+  "resampled": false,
+  "files": [
+    {
+      "file": "kurumi-base.png",
+      "originalSize": [
+        512,
+        640
+      ],
+      "alphaBounds": [
+        48,
+        188,
+        463,
+        592
+      ]
+    },
+    {
+      "file": "kurumi-calm.png",
+      "originalSize": [
+        512,
+        640
+      ],
+      "alphaBounds": [
+        48,
+        188,
+        463,
+        592
+      ]
+    },
+    {
+      "file": "kurumi-determined.png",
+      "originalSize": [
+        512,
+        640
+      ],
+      "alphaBounds": [
+        28,
+        170,
+        483,
+        592
+      ]
+    },
+    {
+      "file": "kurumi-exhausted.png",
+      "originalSize": [
+        512,
+        640
+      ],
+      "alphaBounds": [
+        18,
+        175,
+        494,
+        592
+      ]
+    },
+    {
+      "file": "kurumi-nervous.png",
+      "originalSize": [
+        512,
+        640
+      ],
+      "alphaBounds": [
+        65,
+        196,
+        446,
+        592
+      ]
+    },
+    {
+      "file": "kurumi-panic.png",
+      "originalSize": [
+        512,
+        640
+      ],
+      "alphaBounds": [
+        17,
+        195,
+        494,
+        592
+      ]
+    },
+    {
+      "file": "kurumi-profit.png",
+      "originalSize": [
+        512,
+        640
+      ],
+      "alphaBounds": [
+        1,
+        186,
+        511,
+        592
+      ]
+    }
+  ]
+}
