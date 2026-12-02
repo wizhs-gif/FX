@@ -21,3 +21,7 @@ pnpm build
 ```
 
 `public/assets/` 是游戏使用的素材；`work/` 保存素材原件及制作过程文件。玩法、素材与验收说明见 `docs/`。
+
+## GitHub Pages
+
+`main` 分支更新后，GitHub Actions 会自动测试、构建并部署到 `https://wizhs-gif.github.io/FX/`。首次使用需要在仓库的 **Settings → Pages → Build and deployment** 中将 **Source** 设为 **GitHub Actions**。

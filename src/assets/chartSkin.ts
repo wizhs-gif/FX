@@ -1,3 +1,5 @@
+import { publicAssetUrl } from './publicUrl';
+
 /** Local pixel skins decorate data geometry; missing images keep the plain renderer usable. */
 export const CHART_ART_PATHS = {
   upTop: 'candle-up-top.png', upMiddle: 'candle-up-middle.png', upBottom: 'candle-up-bottom.png', upWick: 'wick-up.png',
@@ -15,7 +17,7 @@ export function loadChartArt(): Promise<ChartArt> {
     const image = new Image();
     image.onload = () => resolve([key, image]);
     image.onerror = () => resolve([key, undefined]);
-    image.src = `/assets/market/chart/${filename}`;
+    image.src = publicAssetUrl(`/assets/market/chart/${filename}`);
   }))).then(entries => { loaded = Object.fromEntries(entries); return loaded; });
   return pending;
 }

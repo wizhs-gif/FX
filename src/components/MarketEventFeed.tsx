@@ -1,3 +1,4 @@
+import { publicAssetUrl } from '../assets/publicUrl';
 import { getFeedEvent } from '../game/eventAnnouncements';
 import { formatGameTime } from '../game/format';
 import type { WorldFeedEntry } from '../game/world';
@@ -12,6 +13,6 @@ export function MarketEventFeed({ feed, onReview }: { feed: readonly WorldFeedEn
       const className = `event-row event-row--${entry.kind}`;
       return reviewable ? <button type="button" className={className} key={entry.id} onClick={() => onReview(entry)} aria-label={`查看事件：${entry.title} · ${entry.kind === 'warning' ? '预警' : entry.kind === 'end' ? '结束' : '发生'}`}>{content}</button> : <div className={className} key={entry.id}>{content}</div>;
     })}</div>
-    {!feed.length ? <p className="empty-state"><img src="/assets/ui/states/empty-market.png" alt="" aria-hidden="true" width={128} height={96} />观察行情，第一条市场消息即将到来。</p> : null}
+    {!feed.length ? <p className="empty-state"><img src={publicAssetUrl('/assets/ui/states/empty-market.png')} alt="" aria-hidden="true" width={128} height={96} />观察行情，第一条市场消息即将到来。</p> : null}
   </section>;
 }

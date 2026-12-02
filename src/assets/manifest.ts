@@ -1,3 +1,5 @@
+import { publicAssetUrl } from './publicUrl';
+
 /**
  * Replaceable visual and audio resource slots.
  *
@@ -508,5 +510,5 @@ export const ASSET_MANIFEST = {
 export type AssetKey = keyof typeof ASSET_MANIFEST
 
 export function getAssetPath(key: AssetKey): string {
-  return ASSET_MANIFEST[key].path
+  return publicAssetUrl(ASSET_MANIFEST[key].path)
 }

@@ -1,3 +1,4 @@
+import { publicAssetUrl } from '../assets/publicUrl';
 import { formatGameTime, formatPrice, formatYuan } from '../game/format';
 import type { TradeRecord } from '../game/types';
 import { CurrencyIcon } from './CurrencyIcon';
@@ -16,6 +17,6 @@ export function TradeLog({ records }: { records: readonly TradeRecord[] }) {
         <td><small>D{entry.day} · {formatGameTime(entry.atMs)}</small><strong>{entry.pair ? <CurrencyIcon symbol={entry.pair} /> : null}{actions[entry.action]} {entry.pair ?? ''} {entry.side ? entry.side === 'long' ? '多' : '空' : ''}</strong>{entry.price ? <small>{formatPrice(entry.price)} · {entry.reason === 'timeout' ? '到时平仓' : entry.reason === 'settlement' ? '日结平仓' : entry.quantity?.toPrecision(4)}</small> : null}</td>
         <td>{formatYuan(entry.cashDeltaCents)}</td><td className={entry.dailyNetDeltaCents >= 0 ? 'value-positive' : 'value-negative'}>{formatYuan(entry.dailyNetDeltaCents)}</td><td>{formatYuan(entry.debtDeltaCents)}</td>
       </tr>)}</tbody></table></div>
-    {records.length === 0 ? <p className="empty-state"><img src="/assets/ui/states/empty-ledger.png" alt="" aria-hidden="true" width={128} height={96} />尚无记录。第一笔订单会从这里开始。</p> : null}
+    {records.length === 0 ? <p className="empty-state"><img src={publicAssetUrl('/assets/ui/states/empty-ledger.png')} alt="" aria-hidden="true" width={128} height={96} />尚无记录。第一笔订单会从这里开始。</p> : null}
   </section>;
 }

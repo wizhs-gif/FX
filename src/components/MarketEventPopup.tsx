@@ -1,5 +1,6 @@
 import { useLayoutEffect, useRef, useState } from 'react';
 import { EVENT_ART } from '../assets/eventArt';
+import { publicAssetUrl } from '../assets/publicUrl';
 import type { EventAnnouncement } from '../game/eventAnnouncements';
 import { WORLD_WARNING_MS } from '../game/world';
 import { CurrencyIcon } from './CurrencyIcon';
@@ -47,7 +48,7 @@ export function MarketEventPopup({ announcement, queuedCount, nowMs, onClose, re
   return <aside ref={root} style={{ top }} className={`market-event-popup${warning || definition.extreme ? ' market-event-popup--danger' : ''}${compact ? ' market-event-popup--compact' : ''}`} role="region" aria-label="市场事件弹窗" data-testid="market-event-popup" data-event-id={definition.id} data-kind={kind} data-mode={mode} data-reduced-motion={reducedMotion} onKeyDown={event => { if (event.key === 'Escape') { event.stopPropagation(); onClose(); } }}>
     <div className="market-event-popup__heading"><strong>{badge}</strong><button type="button" onClick={onClose} aria-label="关闭市场事件弹窗"><UiIcon name="close" /></button></div>
     <div className="market-event-popup__body">
-      <div className="market-event-popup__art">{!failed && art ? <img src={art.src} alt={`${definition.title}事件插图`} width={1024} height={576} draggable={false} onError={() => setFailed(true)} /> : <div className="market-event-popup__art-fallback" aria-label="事件图片暂不可用"><img src="/assets/ui/states/empty-image.png" alt="" aria-hidden="true" width={128} height={96} /><span>{definition.title}</span></div>}{art?.placeholder ? <small>事件示意图 · 待替换</small> : null}</div>
+      <div className="market-event-popup__art">{!failed && art ? <img src={publicAssetUrl(art.src)} alt={`${definition.title}事件插图`} width={1024} height={576} draggable={false} onError={() => setFailed(true)} /> : <div className="market-event-popup__art-fallback" aria-label="事件图片暂不可用"><img src={publicAssetUrl('/assets/ui/states/empty-image.png')} alt="" aria-hidden="true" width={128} height={96} /><span>{definition.title}</span></div>}{art?.placeholder ? <small>事件示意图 · 待替换</small> : null}</div>
       <div className="market-event-popup__copy"><div aria-live="polite" aria-atomic="true"><h2>{definition.title}</h2><p>{announcement.description}</p></div>
         <div className="market-event-popup__tags"><span className="currency-label">{definition.targetPair === 'all' ? '全市场 · 六币种' : <><CurrencyIcon symbol={definition.targetPair} />{definition.targetPair}</>}</span><span>{effects[definition.effect.type]}</span><span>效果 {definition.durationMs / 1000} 模拟秒</span></div>
         <small className="market-event-popup__status">{status}{history ? ' · 仅回看，不重复生效' : ''}</small>
